@@ -1,1 +1,1 @@
-# boot-windows-on-CM1406
+# boot-macos-on-CM1406
